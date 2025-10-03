@@ -19,7 +19,7 @@ scan_storag_slot/
 ├── install.sh                   # Installation script
 └── scripts/
     ├── scan_storage_slots.py    # Main storage scanner
-    └── whatch_storage_slot.py   # Real-time storage monitor
+    └── watch_storage_slot.py   # Real-time storage monitor
 ```
 
 ## Installation
@@ -123,7 +123,7 @@ Found 2 non-zero storage slots:
 Monitor specific storage slots for changes:
 
 ```bash
-python scripts/whatch_storage_slot.py
+python scripts/watch_storage_slot.py
 ```
 
 **Features**:
@@ -158,7 +158,7 @@ To monitor different contracts, edit the contract addresses in the respective sc
 ### Customization
 
 - **Slot Range**: Modify `start_slot` and `end_slot` parameters in `scan_storage_slots.py`
-- **Monitoring Slot**: Change the `slot` variable in `whatch_storage_slot.py`
+- **Monitoring Slot**: Change the `slot` variable in `watch_storage_slot.py`
 - **Check Interval**: Adjust the `time.sleep()` value for different monitoring frequencies
 
 ## Development
